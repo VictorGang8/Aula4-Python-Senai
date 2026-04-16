@@ -1,0 +1,2 @@
+# Aula4-Python-Senai
+PRINCIPAIS MÉTODOS DE STRING
